@@ -4,7 +4,7 @@
 
 ### Added
 
-- Security policy: `SECURITY.md` describes how to report vulnerabilities privately, via GitHub private vulnerability reporting or e-mail to the maintainers, following the CPAN Security Group's guidelines. The `Workflow` POD and `CONTRIBUTING.md` now point to it. PR [#311](https://github.com/perl-workflow/perl-workflow/pull/311) and PR [#PRNUM](https://github.com/perl-workflow/perl-workflow/pull/PRNUM)
+- Security policy: `SECURITY.md` describes how to report vulnerabilities privately, via GitHub private vulnerability reporting or e-mail to the maintainers, following the CPAN Security Group's guidelines. The `Workflow` POD and `CONTRIBUTING.md` now point to it. PR [#311](https://github.com/perl-workflow/perl-workflow/pull/311) and PR [#316](https://github.com/perl-workflow/perl-workflow/pull/316)
 
 ### Documentation
 
