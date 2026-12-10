@@ -1412,6 +1412,13 @@ L<https://github.com/perl-workflow/perl-workflow/issues>
 
 A list of currently known issues can be seen via the same URL.
 
+=head1 REPORTING SECURITY VULNERABILITIES
+
+Security issues should not be reported on the bugtracker website. Please see
+F<SECURITY.md> in the distribution for how to report a vulnerability privately:
+
+L<https://github.com/perl-workflow/perl-workflow/blob/master/SECURITY.md>
+
 =head1 TEST
 
 The test suite can be run using L<prove>

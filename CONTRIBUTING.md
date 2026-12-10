@@ -14,6 +14,8 @@ File an issue if you think you've found a [bug](https://en.wikipedia.org/wiki/So
 
 Please use the [issue template](https://github.com/jonasbn/perl-workflow/blob/master/.github/ISSUE_TEMPLATE.md).
 
+**Do not file security vulnerabilities as issues.** Please report them privately as described in the [security policy](SECURITY.md).
+
 ## Patches
 
 Patches for fixes, features, and improvements are accepted via pull requests.
