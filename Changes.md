@@ -14,7 +14,7 @@
 
 ### Other
 
-- Removed the redundant `use strict;` from all modules: `use v5.14.0` already enables strictures. No change in behaviour. PR [#313](https://github.com/perl-workflow/perl-workflow/pull/313) by @ehuelsmann
+- Removed the redundant `use strict;` from the modules that declare `use v5.14.0`, which already enables strictures. `Workflow::Persister` and `Workflow::Condition::{IsTrue,IsFalse,Result}` keep it, since they don't declare that version. No change in behaviour. PR [#313](https://github.com/perl-workflow/perl-workflow/pull/313) by @ehuelsmann
 
 ## 2.12 2026-10-24 maintenance release, update not required
 
