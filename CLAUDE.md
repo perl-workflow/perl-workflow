@@ -114,7 +114,7 @@ Persisters are swappable backends. The DBI persister stores workflow + history r
 
 - Perl::Critic severity 5 with project overrides in `t/perlcriticrc`.
 - `.editorconfig` is present — respect it (spaces, line endings, etc.).
-- All modules require `use strict; use warnings; use v5.14.0;`.
+- Modules use `use v5.14.0;` and `use warnings;`, with no `use strict;`: `use v5.14.0` already enables strictures (removed in PR #313). Exceptions that still have `use strict;` because they lack `use v5.14.0`: `Persister.pm` (`use 5.013002`) and `Condition::{IsTrue,IsFalse,Result}.pm` (no version line).
 - Error handling uses `Syntax::Keyword::Try` (`try/catch`) rather than bare `eval`.
 - Version strings live in *two* places per module: the `$VERSION` scalar AND a `=head1 VERSION` POD line ("This documentation describes version X.XX of this package") — both must be bumped across all of `lib/`. `dzil` only reads `lib/Workflow.pm`'s scalar via `[VersionFromMainModule]`; nothing enforces the rest. Irregular files a naive search misses: `Exception.pm` (extra padding spaces before `=`), `Condition::{IsTrue,IsFalse,Result}.pm` (assign the bare package name, no `::VERSION` suffix — a pre-existing quirk, don't fix in passing). Verify with `grep -rn "OLD_VERSION" lib/` — must return nothing.
 - `dzil build` regenerates root `README.md` from POD via `[MarkdownInRoot]` — expect and commit this diff alongside version bumps.
