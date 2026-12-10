@@ -3,7 +3,7 @@ package Workflow::Condition::Negated;
 use warnings;
 use v5.14.0;
 
-our $VERSION = '2.12';
+our $VERSION = '2.13';
 
 use parent qw( Workflow::Condition );
 
@@ -41,7 +41,7 @@ Workflow::Condition::Negated - Negate workflow condition result
 
 =head1 VERSION
 
-This documentation describes version 2.12 of this package
+This documentation describes version 2.13 of this package
 
 =head1 DESCRIPTION
 

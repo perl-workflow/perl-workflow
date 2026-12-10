@@ -8,7 +8,7 @@ use Workflow::Exception qw( configuration_error );
 use Carp qw(croak);
 use Syntax::Keyword::Try;
 
-$Workflow::Config::YAML::VERSION = '2.12';
+$Workflow::Config::YAML::VERSION = '2.13';
 
 my $YAML_REQUIRED = 0;
 
@@ -77,7 +77,7 @@ Workflow::Config::YAML - Parse workflow configurations as YAML data structures
 
 =head1 VERSION
 
-This documentation describes version 2.12 of this package
+This documentation describes version 2.13 of this package
 
 =head1 SYNOPSIS
 

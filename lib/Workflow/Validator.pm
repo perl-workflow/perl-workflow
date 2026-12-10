@@ -4,7 +4,7 @@ use warnings;
 use v5.14.0;
 use parent qw( Workflow::Base );
 
-$Workflow::Validator::VERSION = '2.12';
+$Workflow::Validator::VERSION = '2.13';
 
 my @FIELDS = qw( description name );
 __PACKAGE__->mk_accessors(@FIELDS);
@@ -32,7 +32,7 @@ Workflow::Validator - Interface definition for data validation
 
 =head1 VERSION
 
-This documentation describes version 2.12 of this package
+This documentation describes version 2.13 of this package
 
 =head1 SYNOPSIS
 
