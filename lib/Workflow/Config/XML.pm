@@ -8,7 +8,7 @@ use Workflow::Exception qw( configuration_error );
 use Carp qw(croak);
 use Syntax::Keyword::Try;
 
-$Workflow::Config::XML::VERSION = '2.12';
+$Workflow::Config::XML::VERSION = '2.13';
 
 my %XML_OPTIONS = (
     action => {
@@ -123,7 +123,7 @@ Workflow::Config::XML - Parse workflow configurations from XML content
 
 =head1 VERSION
 
-This documentation describes version 2.12 of this package
+This documentation describes version 2.13 of this package
 
 =head1 SYNOPSIS
 

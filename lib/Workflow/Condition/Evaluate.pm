@@ -6,7 +6,7 @@ use parent qw( Workflow::Condition );
 use Safe;
 use Workflow::Exception qw( configuration_error );
 
-$Workflow::Condition::Evaluate::VERSION = '2.12';
+$Workflow::Condition::Evaluate::VERSION = '2.13';
 
 my @FIELDS = qw( test );
 __PACKAGE__->mk_accessors(@FIELDS);
@@ -63,7 +63,7 @@ Workflow::Condition::Evaluate - Inline condition that evaluates perl code for tr
 
 =head1 VERSION
 
-This documentation describes version 2.12 of this package
+This documentation describes version 2.13 of this package
 
 =head1 SYNOPSIS
 

@@ -15,7 +15,7 @@ my @FIELDS   = qw( id type description state last_update time_zone
 my @INTERNAL = qw( _factory _observers );
 __PACKAGE__->mk_accessors( @FIELDS, @INTERNAL );
 
-$Workflow::VERSION = '2.12';
+$Workflow::VERSION = '2.13';
 
 use constant NO_CHANGE_VALUE => 'NOCHANGE';
 
@@ -449,7 +449,7 @@ Workflow - Simple, flexible system to implement workflows
 
 =head1 VERSION
 
-This documentation describes version 2.12 of Workflow
+This documentation describes version 2.13 of Workflow
 
 =head1 SYNOPSIS
 
@@ -1411,6 +1411,13 @@ Bug reporting should be done either via Github issues
 L<https://github.com/perl-workflow/perl-workflow/issues>
 
 A list of currently known issues can be seen via the same URL.
+
+=head1 REPORTING SECURITY VULNERABILITIES
+
+Security issues should not be reported on the bugtracker website. Please see
+F<SECURITY.md> in the distribution for how to report a vulnerability privately:
+
+L<https://github.com/perl-workflow/perl-workflow/blob/master/SECURITY.md>
 
 =head1 TEST
 

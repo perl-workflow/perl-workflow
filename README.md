@@ -8,7 +8,7 @@ Workflow - Simple, flexible system to implement workflows
 
 # VERSION
 
-This documentation describes version 2.12 of Workflow
+This documentation describes version 2.13 of Workflow
 
 # SYNOPSIS
 
@@ -496,6 +496,19 @@ we're naming exactly the subroutine ('other\_sub()' in the class
 All configured observers get all events. It's up to each observer to
 figure out what it wants to handle.
 
+It's also possible to configure observers separately from the workflow
+configuration: you can add observers in observer configuration files
+added to the factory. Such configuration would look like this:
+
+    <observers>
+      <observer type="ObservedItem" class="SomeObserver" />
+      <observer type="ObservedItem" sub="SomeOtherObserver::Functions::other_sub" />
+    </observers>
+
+This pattern is intended to allow you to add observers without modifying
+the workflow configuration itself, which is useful if the workflows are
+part of a standard deployment and you need to add additional behaviour to it.
+
 # WORKFLOW METHODS
 
 The following documentation is for the workflow object itself rather
@@ -844,6 +857,13 @@ Bug reporting should be done either via Github issues
 [https://github.com/perl-workflow/perl-workflow/issues](https://github.com/perl-workflow/perl-workflow/issues)
 
 A list of currently known issues can be seen via the same URL.
+
+# REPORTING SECURITY VULNERABILITIES
+
+Security issues should not be reported on the bugtracker website. Please see
+`SECURITY.md` in the distribution for how to report a vulnerability privately:
+
+[https://github.com/perl-workflow/perl-workflow/blob/master/SECURITY.md](https://github.com/perl-workflow/perl-workflow/blob/master/SECURITY.md)
 
 # TEST
 

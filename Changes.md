@@ -1,5 +1,21 @@
 # Revision history for the Workflow Perl Distribution
 
+## 2.13 2026-12-10 maintenance release, update not required
+
+### Added
+
+- Security policy: `SECURITY.md` describes how to report vulnerabilities privately, via GitHub private vulnerability reporting or e-mail to the maintainers, following the CPAN Security Group's guidelines. The `Workflow` POD and `CONTRIBUTING.md` now point to it. PR [#311](https://github.com/perl-workflow/perl-workflow/pull/311) and PR [#316](https://github.com/perl-workflow/perl-workflow/pull/316)
+
+### Documentation
+
+- Documented the `may_stop` and `autorun` state configuration parameters in `Workflow::Config`. PR [#310](https://github.com/perl-workflow/perl-workflow/pull/310) by @ehuelsmann
+- Documented how to register stand-alone observer configuration, in `Workflow`, `Workflow::Factory` and the XML, YAML and Perl configuration parsers. PR [#312](https://github.com/perl-workflow/perl-workflow/pull/312) by @ehuelsmann
+- Documented context serialization in `Workflow::Persister::DBI`. Issue [#6](https://github.com/perl-workflow/perl-workflow/issues/6) (RT:89900), fixed via PR [#314](https://github.com/perl-workflow/perl-workflow/pull/314) by @ehuelsmann
+
+### Other
+
+- Removed the redundant `use strict;` from all modules: `use v5.14.0` already enables strictures. No change in behaviour. PR [#313](https://github.com/perl-workflow/perl-workflow/pull/313) by @ehuelsmann
+
 ## 2.12 2026-10-24 maintenance release, update not required
 
 ### Changed
