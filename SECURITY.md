@@ -1,8 +1,8 @@
 # Security Policy for the Workflow distribution
 
 Report security issues privately via GitHub's "Report a vulnerability" button on
-<https://github.com/perl-workflow/perl-workflow/security>, or by e-mail to
-`<SECURITY-CONTACT-EMAIL>`.
+<https://github.com/perl-workflow/perl-workflow/security>, or by e-mail to both
+maintainers at <ehuels+security@gmail.com> and <jonasbn@gmail.com>.
 
 This is the Security Policy for the CPAN distribution `Workflow`.
 
@@ -21,8 +21,9 @@ one of two ways:
 - **GitHub private vulnerability reporting (preferred):** go to the
   [Security Advisories](https://github.com/perl-workflow/perl-workflow/security/advisories)
   page and click the "Report a vulnerability" button.
-- **E-mail:** `<SECURITY-CONTACT-EMAIL>`, if you do not have, or do not
-  want to use, a GitHub account.
+- **E-mail:** send one message addressed to both maintainers,
+  <ehuels+security@gmail.com> and <jonasbn@gmail.com>, if you do not have,
+  or do not want to use, a GitHub account.
 
 Please include as many details as possible, including code samples or test
 cases, so that we can reproduce the issue. Check that your report does not
